@@ -1,0 +1,36 @@
+{
+"name": "HandleVault · mechDial",
+"short_name": "mechDial",
+"description": "Double-wheel pacing and workflow dial for Mechanical, Electrical & Industrial Tech — preventive maintenance (PM) cycle, parts/tool check, calibration/test, and uptime milestone.",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait-primary",
+"background_color": "#fafaf9",
+"theme_color": "#b45309",
+"categories": ["business", "productivity", "utilities"],
+"icons": [
+{
+"src": "./favicon.svg",
+"sizes": "any",
+"type": "image/svg+xml"
+},
+{
+"src": "./icon-152.png",
+"sizes": "152x152",
+"type": "image/png"
+},
+{
+"src": "./icon-192.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any maskable"
+},
+{
+"src": "./icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+]
+}
