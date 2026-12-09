@@ -79,7 +79,7 @@ Clone or download this repository and open `index.html` directly in your browser
 git clone [https://github.com/handlevault-official/mechDial.git](https://github.com/handlevault-official/mechDial.git)
 cd mechDial
 
-#### Project Structure
+## 🗂️Project Structure
 
 mechDial/
 ├── .github/
