@@ -80,7 +80,6 @@ git clone [https://github.com/handlevault-official/mechDial.git](https://github.
 cd mechDial
 
 ## 🗂️ Project Structure
-
 mechDial/
 ├── .github/
 │   ├── FUNDING.yml                  # Ko-fi funding configuration (handlevaultofficial)
